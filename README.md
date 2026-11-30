@@ -68,14 +68,14 @@ Turns a task list into a day-by-day calendar of small goals, and tracks progress
 <!--START_SECTION:waka-->
 
 ```txt
-From: 22 November 2026 - To: 29 November 2026
+From: 23 November 2026 - To: 30 November 2026
 
-Total Time: 7 hrs 5 mins
+Total Time: 2 hrs 16 mins
 
-TypeScript   6 hrs 8 mins          █████████████████████▓░░░   86.48 %
-SQL          33 mins               ██░░░░░░░░░░░░░░░░░░░░░░░   07.86 %
-JavaScript   17 mins               █░░░░░░░░░░░░░░░░░░░░░░░░   04.18 %
-Markdown     6 mins                ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.48 %
+TypeScript   1 hr 42 mins          ██████████████████▓░░░░░░   75.17 %
+JavaScript   14 mins               ██▓░░░░░░░░░░░░░░░░░░░░░░   10.31 %
+SQL          13 mins               ██▒░░░░░░░░░░░░░░░░░░░░░░   09.92 %
+Markdown     6 mins                █░░░░░░░░░░░░░░░░░░░░░░░░   04.61 %
 ```
 
 <!--END_SECTION:waka-->
